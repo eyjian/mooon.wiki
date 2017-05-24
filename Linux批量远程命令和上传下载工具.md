@@ -1,3 +1,5 @@
+https://github.com/eyjian/mooon/releases/tag/mooon-tools
+
 mooon_ssh：批量远程命令工具，在多台机器上执行指定命令
 mooon_upload：批量远程上传工具，上传单个或多个文件到单台或多台机器
 mooon_download：批量远程下载工具，从指定机器下载一个或多个文件
